@@ -1,0 +1,13 @@
+{
+  "name": "coatcheck",
+  "version": "1.0.0",
+  "description": "First-party web analytics that never stores an IP address. Visits, reading time, and returning readers — explainable in one honest paragraph.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["analytics", "privacy", "first-party", "no-ip", "gpc", "sendbeacon"],
+  "author": "Michael Tomasch <michael@penguina.io>",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
